@@ -21,7 +21,7 @@ Well i guess so :(
 ## So what did you do to fix that problem?
 To understand that you all need to know how this farming system works.
 So to hold it as simple as possible, every time you can click the Pushits button, a link is generated.
-So you only will be redirected to this lin and get your Pushits. So what Rayset did was pretty interesting.
+So you only will be redirected to this link and get your Pushits. So what Rayset did was pretty interesting.
 ### So how did the fix works?
 If I focus the button another way than before,
 I get the right button again. But instead of clicking on it, i just read the generated link out. And i redirect
