@@ -2,5 +2,5 @@
 
 ## Table of Contents
 
-1. Installation 
-2. Changes of Script
+1. Changes of Script
+2. Installation 
