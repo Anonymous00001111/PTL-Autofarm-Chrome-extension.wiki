@@ -30,3 +30,7 @@ manually to the site.
 ## So what do you think Rayset will do now?
 Haha, i see this more than a game. If he is willing to play this game I'm happy to take part of it. As i already mention, i love the PT-community, I just like to make things a bit interesting :)
 I really hope he take it as easy as it is.
+
+## Why is your code open source, chrome provides an extra packer for plugins?
+Well that's easy to answer, Rayset cant hide his source code from me, so i wont hide mine.
+Its still a game remember, we keep things fair!
